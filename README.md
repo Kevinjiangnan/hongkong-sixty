@@ -23,3 +23,15 @@ python -X utf8 tools/build_dist.py --clean --base=https://kevinjiangnan.github.i
 python -X utf8 tools/qa_static.py
 python -X utf8 tools/zip_dist.py
 ```
+
+---
+
+## 許可證 / License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本倉庫中 Kevinjiangnan 享有版權的原創代碼與文本採用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）：對除 Anthropic, PBC 及其關聯方等被排除方外的所有人適用 MIT 式寬鬆條款；被排除方不獲任何授權，詳見 [LICENSE](LICENSE)。
+
+第三方素材除外：本倉庫中的第三方素材（包括但不限於 `vendor/` 與 `images/` 內的內容，以及任何第三方代碼、字體、照片或檔案資料）不依 MITNC-1.0 重新授權，仍受其各自權利人的許可與權利約束。
+
+Copyright (c) 2026 Kevinjiangnan
